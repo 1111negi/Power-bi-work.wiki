@@ -2,11 +2,11 @@
 To create a clean and understandable Data Model i.e. creating an appropriate relationship between the tables within the model
 
 
-# Pre-requisite 
+## Pre-requisite 
 - Power Bi desktop and clean datasets
-## Divide all the tables into two categories as mentioned below:
-- Lookup tables: These tables contain descriptive data about our Fact tables for eg: customer info, employee info, product info, etc.
-- Fact tables: These tables contain factual data for eg: sales of the store, store inventory.                                         
+- Divide all the tables into two categories as mentioned below:
+- 1. Lookup tables: These tables contain descriptive data about our Fact tables for eg: customer info, employee info, product info, etc.
+- 2. Fact tables: These tables contain factual data for eg: sales of the store, store inventory.                                         
 
 ## To create a data model using given data sets:
 
