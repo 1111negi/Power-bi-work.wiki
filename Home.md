@@ -13,4 +13,4 @@
 |----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |  PowerBi Introduction| https://www.youtube.com/watch?v=AGrl-H87pRU&t=244s |
 |  Dax measures basic | https://www.youtube.com/watch?v=QJw4HkagVWc&t=2009s |
-|  PowerBi Desktop |  |
+|  PowerBi Desktop | https://github.com/1111negi/Power-bi-work/blob/main/GetFreeCourses.Co-Udemy-Microsoft-Power-BI-Desktop-for-Business-Intelligence.zip |
