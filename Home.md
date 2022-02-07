@@ -1,4 +1,5 @@
-## Welcome to the Power-bi-work wiki!
+# AIM
+To master Power bi desktop and Power bi service
 
 # Learning Material
 | Task |Details|
